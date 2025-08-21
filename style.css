@@ -1,0 +1,15 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: black;
+  color: lime;
+  font-family: monospace;
+}
+
+.clock {
+  border: 3px solid lime;
+  padding: 20px;
+  border-radius: 10px;
+}
